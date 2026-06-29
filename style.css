@@ -1,0 +1,181 @@
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #0f172a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #333;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+header:hover {
+    transform:scale(1.03);
+}
+
+nav {
+    background: #1e293b;
+    border-radius: 5px;
+    padding: 10px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: cadetblue;
+}
+
+nav a:hover{
+    color:rgb(175, 248, 103);
+}
+
+.container{
+    display: flex;
+    justify-content:space-around;
+}
+
+section{
+    flex: 1;
+    background: #1e293b;
+    padding:20px;
+    margin:20px;
+    border-radius:15px;
+}
+
+section h2{
+    color: cadetblue;
+    
+}
+
+section p{
+    color: white;
+}
+
+section {
+    box-shadow:0 2px 8px rgba(0,0,0,2);
+}
+
+section:hover {
+    transform:translateY(-10px);
+}
+
+article{
+background-color: #1e293b;
+padding: 20px;
+margin: 20px;
+border-radius: 25px;
+}
+
+article h3 {
+    color: cadetblue;
+}
+
+article p {
+    color: white;
+}
+
+article :hover {
+    transform:scale(1.03);
+}
+
+article {
+    box-shadow:0 2px 8px rgba(0,0,0,2);
+}
+
+h1{
+    color: #38bdf8;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+}
+
+p{
+     color: rgb(246, 248, 249);
+   
+}
+
+
+ul{
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    width: 300px;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+
+}
+
+ul:hover{
+        transform: translateY(-10px);
+
+}
+
+a{
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #0cb73f;
+}
+
+h2 {
+
+color: #f8f9f9;    
+}
+
+h3 {
+
+    color: blanchedalmond;
+}
+
+img{
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+ img:hover{
+    transform: scale(1.05) rotate(2deg);
+}
+
+
+.hobby-card{
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+    flex: 1;
+}
+
+.hobby-card:hover{
+    transform: translateY(-10px);
+}
+
+.hobbies-container{
+    display: flex;
+    gap: 20px;
+}
+
+
+footer {
+    background: #333;
+    border-radius: 10px;
+    color: #f4f4f4;
+    text-align :center;
+    padding: 10px;
+    margin-top: 10px;
+}
