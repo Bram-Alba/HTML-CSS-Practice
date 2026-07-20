@@ -1,77 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Sign Up Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="signup-page">
+    
 
-           <a href="index.html">Go Back To Home Page</a>
+<div class="form-container">
+
+           <a href="index.html" class="home-btn">← Home</a>
+
+           <h1>Create Your Account</h1>
 
            <!-- FORM -->
-    <form action="/signup">
-        <div>
-        <label>First Name</label>
-        <input type="text"
-        placeholder="type in your first name"/>
-        </div>
-        <br>
+    <form action="#">
 
-        <div>
-        <label>Surname</label>
-        <input type="text"
-        placeholder="type in your surname"/>
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter your username"
+            autocomplete="username"
+            required>
         </div>
-        <br>
 
-        <div>
-        <label>email</label>
-        <input type="email"
-        placeholder="type in your email"/>
+        <div class="form-group">
+        <label for="firstname">First Name</label>
+        <input
+        type="text"
+        id="firstname"
+        name="firstname"
+        placeholder="Enter your first name"
+        autocomplete="given-name"
+        required>
         </div>
-        <br>
 
-        <div>
-            <label>Password</label>
-            <input type="password"
-            placeholder="type new password"/>
+        <div class="form-group">
+        <label for="surname">Surname</label>
+        <input 
+        type="text"
+        id="surname"
+        name="surname"
+        placeholder="Enter your surname"
+        autocomplete="family-name"
+        required>
         </div>
-        <br> 
 
-        <div>
-            <label>Phone number</label>
-            <input type="tel"
-            placeholder="type in your phone number">
+        <div class="form-group">
+        <label for="email">Email</label>
+        <input 
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        autocomplete="email"
+        required>
         </div>
-        <br> 
 
-        <div>
-            <label>Date</label>
-            <input type="date">
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input 
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter new password"
+            minlength="8"
+            autocomplete="new-password"
+            required>
         </div>
-        <br>
 
-        <div>
-            <lable>message</lable>
+        <div class="form-group">
+            <label for="phonenumber">Phone Number</label>
+            <input 
+            type="tel"
+            id="phonenumber"
+            name="phonenumber"
+            placeholder="Enter your phone number"
+            autocomplete="tel"
+            required>
+        </div>
+
+        <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input 
+            type="date"
+            id="dob"
+            name="dob"
+            autocomplete="bday"
+            required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
             <textarea
-            placeholder="Type your message here"></textarea>
+            id="message"
+            name="message"
+            placeholder="Enter message here"></textarea>
         </div>
-        <br>
 
-        <div>
-            <label>Level</label>
-            <select>
+        <div class="form-group">
+            <label for="level">Level</label>
+            <select
+            id="level"
+            name="level"
+            required>
                 <option value="i">Beginner</option>
                 <option value="ii">Mid level</option>
                 <option value="iii">Pro</option>
             </select>
         </div>
-        <br>
+        
+        <div class="button-group">
+                   <button type="reset">Clear</button>
+                   <button type="submit">Create Account</button>
+        </div>
 
-        <button type="submit">submit</button>
+        <p class="login-text">
+                   Already Have an Account ?
+                  <a href="login.html">Log in</a>
+        </p>
 
 
     </form>
-
+</div>
 
 </body>
 </html>
