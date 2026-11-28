@@ -405,6 +405,147 @@ ul {
 }
 
 /* =========================================================
+   SHARED SUB-PAGE LAYOUT
+   ========================================================= */
+.page-shell {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-xl) var(--space-lg) var(--space-2xl);
+}
+
+.page-head {
+    margin-bottom: var(--space-xl);
+}
+
+.page-head h1 {
+    color: var(--text);
+    margin-bottom: var(--space-sm);
+}
+
+.page-section {
+    margin-bottom: var(--space-xl);
+}
+
+.profile-img {
+    max-width: 320px;
+    margin-bottom: var(--space-md);
+}
+
+/* =========================================================
+   FORM HEADERS
+   ========================================================= */
+.form-head {
+    margin-bottom: var(--space-lg);
+}
+
+.form-head h1 {
+    color: var(--text);
+    text-align: left;
+    text-shadow: none;
+    margin-bottom: var(--space-xs);
+}
+
+.form-sub {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.optional {
+    color: var(--text-dim);
+    font-weight: 400;
+    font-size: 0.85rem;
+}
+
+/* =========================================================
+   BUTTON VARIANTS
+   ========================================================= */
+.btn-secondary {
+    background: transparent !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text) !important;
+    box-shadow: none !important;
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
+    background: var(--accent-soft) !important;
+    box-shadow: none !important;
+}
+
+/* =========================================================
+   LISTS
+   ========================================================= */
+.styled-list {
+    background: linear-gradient(180deg, var(--bg-panel), var(--bg-panel-alt));
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg) var(--space-lg) var(--space-lg) 2.75rem;
+    margin: var(--space-md) 0 0;
+    box-shadow: var(--shadow-sm);
+    max-width: 420px;
+}
+
+.styled-list li {
+    color: var(--text-muted);
+    margin-bottom: var(--space-xs);
+    padding-left: 0.25rem;
+}
+
+.styled-list li::marker {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* =========================================================
+   HOME BUTTON (sub-page breadcrumb)
+   ========================================================= */
+.home-btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin-bottom: var(--space-lg);
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background var(--transition), color var(--transition),
+                border-color var(--transition), transform var(--transition);
+}
+
+.home-btn:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateX(-3px);
+}
+
+/* =========================================================
+   FORM PAGE ADJUSTMENTS
+   ========================================================= */
+.signup-page .form-container,
+.login-page .form-container,
+.forget-password-page .form-container,
+.verification-page .form-container,
+.reset-password-page .form-container {
+    max-width: 520px;
+}
+
+@media (max-width: 520px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
    FOOTER
    ========================================================= */
 .site-footer {
