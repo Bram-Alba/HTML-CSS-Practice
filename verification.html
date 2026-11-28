@@ -3,48 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verify Code</title>
+    <meta name="description" content="Verify your email for Bram Website.">
+    <title>Verify Code — Bram</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
-
-
 <body class="verification-page">
 
-    <div class="form-container">
+    <main class="form-container">
+
+        <a href="index.html" class="home-btn">← Home</a>
+
+        <header class="form-head">
+            <h1>Verify Your Email</h1>
+            <p class="form-sub">We sent a 6-digit verification code to your registered email address.</p>
+        </header>
 
         <form action="#">
-            <a href="index.html" class="home-btn">←Home</a>
-               
-                <h1>Verify Your Email</h1>
 
+            <div class="form-group">
+                <label for="verification">Verification Code</label>
+                <input type="tel" id="verification" name="verification"
+                       placeholder="Enter 6-digit code"
+                       inputmode="numeric"
+                       maxlength="6" required>
+            </div>
 
-              <div class="form-group">
-                <label for="verification">
-                  We sent a 6-digit verification code to your registered email address.
-                </label>
-                <input
-                type="tel"
-                id="verification"
-                name="verification"
-                placeholder="Enter 6-digit code"
-                maxlength="6"
-                required>
-              </div>
-
-
-              <div class="button-group">
+            <div class="button-group">
                 <button type="submit">Verify Code</button>
-              </div>
+            </div>
 
-              <P class="login-text">
-                Verification Successful ?
-                <a href="reset-password.html">Continue to Reset Password</a>
-              </P>
-
+            <p class="login-text">
+                Verification successful? <a href="reset-password.html">Continue to Reset Password</a>
+            </p>
 
         </form>
-    </div>
-    
+    </main>
+
 </body>
 </html>
