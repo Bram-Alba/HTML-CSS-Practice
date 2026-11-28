@@ -3,63 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bram Site</title>
+    <meta name="description" content="Bram Website — a personal space for learning, building, and sharing my coding journey.">
+    <title>Bram — Personal Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My Website</h1>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo" aria-label="Bram home">Bram<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="My-Hobbies.html">Hobbies</a>
+                <a href="practice.html">Practice</a>
+                <a href="sign-up.html" class="btn-nav">Sign Up</a>
+            </nav>
+        </div>
     </header>
 
-    <div class="container">
+    <main>
 
-        <section>
-            <h2>HTML</h2>
-            <p>I am Learning HTML</p>
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Front-end learner &amp; builder</p>
+                <h1>Hi, I'm Bram. I build things for the web.</h1>
+                <p class="hero-text">
+                    I'm learning HTML, CSS, and JavaScript one project at a time.
+                    This is where I document my journey and share what I build.
+                </p>
+                <div class="hero-actions">
+                    <a href="practice.html" class="btn btn-primary">See My Work</a>
+                    <a href="sign-up.html" class="btn btn-ghost">Sign Up</a>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>CSS</h2>
-            <p>I am learning CSS.</p>
+        <!-- ===== SKILLS / FEATURE CARDS ===== -->
+        <section id="about" class="section">
+            <div class="section-head">
+                <h2>What I'm Learning</h2>
+                <p class="section-sub">A few of the tools I'm getting comfortable with.</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+                    <h3>HTML</h3>
+                    <p>Semantic, accessible markup that gives content structure and meaning.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">#</div>
+                    <h3>CSS</h3>
+                    <p>Layouts, gradients, and motion — turning plain pages into polished interfaces.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Bringing interactivity to the web. Next up on my learning roadmap.</p>
+                </article>
+            </div>
         </section>
 
-        <section>
-            <h2>JavaScript</h2>
-            <p>I will learn JavaScript next</p>
+        <!-- ===== ABOUT / CONTENT ===== -->
+        <section class="section">
+            <div class="content-split">
+                <div class="content-text">
+                    <h2>Welcome to my practice space</h2>
+                    <p>
+                        This site started as a simple HTML exercise and has become my
+                        playground for experimenting with design, layout, and code.
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit
+                        magnam alias nihil quae sequi et, iste iusto molestiae, sit nam
+                        eaque tempore placeat sint beatae.
+                    </p>
+                    <a href="My-Hobbies.html" class="btn btn-primary">Explore My Hobbies</a>
+                </div>
+
+                <aside class="content-card">
+                    <h3>My Coding Journey</h3>
+                    <p>
+                        I started with HTML basics and am steadily moving toward full
+                        front-end development. Every page here is a step forward.
+                    </p>
+                    <ul class="check-list">
+                        <li>Learning semantic HTML</li>
+                        <li>Styling with modern CSS</li>
+                        <li>Preparing for JavaScript</li>
+                    </ul>
+                </aside>
+            </div>
         </section>
 
+    </main>
 
-    </div>
-
-    <!--Link to my hobbies, sign in, practice-->
-
-<nav>
-<a href="My-Hobbies.html">Hobbies</a>
-<a href="practice.html">Practice</a>
-<a href="sign-up.html">Sign Up</a>
-</nav>
-
-    <section>
-    <h2>Welcome to My Practice</h2>
-
-    <p>This is my HTML practice</p>
-
-    <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit magnam alias nihil quae sequi et, iste iusto molestiae, sit nam eaque tempore placeat sint beatae.
-    </p>
-    </section>
-    
-
-<article>
-    <h3>My coding Journey</h3>
-    <p>I started learning HTML and building websites.</p>
-</article>
-
-
-
-<footer>
-    <p>© 2026 Bram Website</p>
-</footer>
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 Bram Website</p>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#about">About</a>
+                <a href="My-Hobbies.html">Hobbies</a>
+                <a href="practice.html">Practice</a>
+                <a href="sign-up.html">Sign Up</a>
+            </nav>
+        </div>
+    </footer>
 
 </body>
 </html>
